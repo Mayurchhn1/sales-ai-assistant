@@ -1,0 +1,6 @@
+tools:
+  bq_query:
+    kind: bigquery
+    config:
+      project_id: multi-agent-assistant-492409
+      dataset: mcp_dataset
