@@ -1,6 +1,7 @@
-# AI Sales Follow-up Assistant
+# AI Sales Conversation Assistant
 
-An AI-powered assistant designed to help sales professionals manage conversations, generate summaries, and automate follow-ups using Generative AI.
+An AI-powered assistant designed to help sales professionals analyze conversations, generate summaries, and draft follow-up messages using Generative AI.
+
 
 ---
 
@@ -11,9 +12,9 @@ An AI-powered assistant designed to help sales professionals manage conversation
 
 ## 📌 Problem
 Sales professionals often:
-- Miss follow-ups  
-- Lose track of conversations  
-- Fail to convert leads effectively  
+- Miss important conversation details  
+- Lose track of key insights  
+- Struggle to craft timely follow-up messages 
 
 This results in missed opportunities and reduced productivity.
 
@@ -22,7 +23,7 @@ This results in missed opportunities and reduced productivity.
 ## 💡 Solution
 The AI Sales Follow-up Assistant analyzes conversation inputs and generates:
 - Clear summaries  
-- Smart follow-up suggestions  
+- Context-aware follow-up drafts
 
 Helping sales teams stay organized and consistent.
 
@@ -30,7 +31,7 @@ Helping sales teams stay organized and consistent.
 
 ## ⚙️ Features
 - 🧠 AI-based conversation summarization  
-- ✉️ Smart follow-up message generation  
+- ✉️ Follow-up message drafting (user-initiated)  
 - ⚡ Real-time input processing  
 - 🖥️ Simple and intuitive UI  
 - 🔄 Scalable for CRM integration  
@@ -40,10 +41,10 @@ Helping sales teams stay organized and consistent.
 ## 🧠 How It Works
 1. User inputs conversation or notes  
 2. System processes the input  
-3. AI logic extracts key insights  
+3. AI extracts key insights 
 4. Generates:
    - Summary  
-   - Follow-up message  
+   - Follow-up draft  
 
 ---
 
@@ -56,6 +57,14 @@ Helping sales teams stay organized and consistent.
 
 ---
 
+## 🔒 Compliance & Usage
+	•	All actions are user-initiated
+	•	No automated or unsolicited messaging
+	•	The system does not send messages on behalf of users
+	•	Designed as a decision-support tool, not an automation engine
+
+---
+
 ## 📸 Demo Preview
 *(Add your app screenshot here for better impact)*
 
@@ -64,15 +73,14 @@ Helping sales teams stay organized and consistent.
 ## 🔮 Future Scope
 - Integration with Google Gemini API  
 - CRM integration (HubSpot, Salesforce)  
-- WhatsApp / Email automation  
-- Voice-based interaction  
+- Enhanced analytics and insights  
 
 ---
 
 ## 🎯 Impact
-- Improves follow-up consistency  
+- Improves response quality  
 - Saves time for sales professionals  
-- Enhances lead conversion rates  
+- Enhances lead conversion strategies  
 - Reduces manual effort  
 
 ---
